@@ -14,7 +14,7 @@ def get_imdb_list():
     connection = get_connection()
     try:
        cur=connection.cursor()
-       movie_list=cur.execute("SELECT * from imdb")
+       cur.execute("SELECT * from imdb")
        return cur.fetchall()
     finally:
        connection.close()
